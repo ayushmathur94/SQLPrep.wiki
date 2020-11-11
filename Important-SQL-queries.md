@@ -1,13 +1,18 @@
-1.) Create Database Query -:
-SQL > Create Database Automobiles ;
+1.) Create Database Query -:  <br/>
 
-If Database with same name already exists check -: 
-SQL > Create Database if not exists Automobiles ;
+       SQL > Create Database Automobiles ;
 
-2.) To print current database name -:
-SQL >  select * from v$database;
-##OR##
-SQL >  select ora_database_name from dual;
+If Database with same name already exists check -:  <br/>
+
+       SQL > Create Database if not exists Automobiles ;
+
+2.) To print current database name -:  <br/>
+
+       SQL >  select * from v$database;
+
+>or
+
+       SQL >  select ora_database_name from dual;
 
 3.) show databases;
 
