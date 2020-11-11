@@ -14,24 +14,34 @@ If Database with same name already exists check -:  <br/>
 
        SQL >  select ora_database_name from dual;
 
-3.) show databases;
+3.)To show databases -:
+      
+       SQL > show databases;
 
 4.) To create a table in database , for a new user we have to grant privilages to that new user (called creating schema)
-# For new user 
-a.) $ sqlplus  /nolog
-SQL > conn sys as sysdba
-enter password of sysdba (superuser for oracle db)
-connected.
-SQL > Grant create table to testuser ;
+### # For new user        <br/>
+a.) $ sqlplus  /nolog     <br/>
+
+      SQL > conn sys as sysdba  
+
+enter password of sysdba (superuser for oracle db) <br/>
+connected. <br/>
+
+      SQL > Grant create table to testuser ;   
 
 b).To create a table in database connect to database with db user (eg. here testuser)
 
-SQL > create table TataMotors(modelname varchar2(200));
+      SQL > create table TataMotors(modelname varchar2(200));
 _________________________________________________________________________________________________________
-5.) Alter a table -:   ALTER TABLE table_name action;
+5.) Alter a table -:   
 
-5.1) Oracle ALTER TABLE ADD column -:   ALTER TABLE table_name ADD column_name type constraint;
-SQL > alter table tatamotors add falsecolumn varchar2(200);
+     ALTER TABLE table_name action;
+
+5.1) Oracle ALTER TABLE ADD column -:  
+
+      ALTER TABLE table_name ADD column_name type constraint;
+
+      SQL > alter table tatamotors add falsecolumn varchar2(200);
 __________________________________________________________________________________________________________
 5.2) Oracle ALTER TABLE ADD multiplecolumns : To add multiple columns to a table at the same time, you place the new columns inside the parenthesis 
 SQL > ALTER TABLE table_name
