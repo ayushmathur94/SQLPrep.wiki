@@ -47,7 +47,7 @@ ORA-01950: no privileges on tablespace 'USERS'
 
 To avoid this, you need to give your user a tablespace quota. You'll want to do this on their default tablespace. Which you can find with:
 
-<pre> select default_tablespace from dba_users where  username = 'testuser '; </pre>
+<pre> <b> select default_tablespace from dba_users where  username = 'testuser '; </b> </pre>
 
 SYSTEM
 DEFAULT_TABLESPACE   
@@ -55,7 +55,7 @@ USERS
 
 Assign the quota by altering the user, like so:
 <pre>
-alter user data_owner quota unlimited on users;
+<b> alter user data_owner quota unlimited on users; </b>
 
 </pre>
 
