@@ -10,6 +10,14 @@ enter sys/system/admin password </pre>
 <pre> <b> Create Database if not exists Automobiles ; </b> </pre>
 <pre>4.) To print current database name -: <b> select ora_database_name from dual; </b> </pre>
 
+Create User
+<pre> <b> create user new_username identified by "password"; </b> </pre>
+
+<pre> Grant Create session privilige to newly created user 
+<b> grant create session to data_owner; </pre>
+
+
+
 CREATE A TABLE
 <pre>5.) To create a table in database , for a new user we have to grant privilages to that new user (called creating schema)
   SQL > <b> Grant create table to testuser ;  </b>   </pre>
