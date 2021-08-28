@@ -13,17 +13,43 @@ enter sys/system/admin password </pre>
 Create User
 <pre> <b> create user new_username identified by "password"; </b> </pre>
 
+
+if we want to connect with new user, first grant create session privilige to new user, otherwise will give below error 
+<pre> 
+conn data_owner/Supersecurepassword!
+
+ORA-01045: user DATA_OWNER lacks CREATE SESSION privilege; logon denied
+</pre>
 <pre> Grant Create session privilige to newly created user 
 <b> grant create session to testuser ; </pre>
 
-<pre>   To create a table in database , for a new user we have to grant privilages to that new user (called creating schema)
+
+
+<pre> To create a table in database , for a new user we have to grant privilages to that new user (called creating schema)
 <b> Grant create table to testuser ;  </b>   </pre>
+
+This allows you to make tables. As well as indexes and constraints on them. But critically, not store data in them!
+Which is could lead to embarrassing errors when deploy your brand new application:
+</pre>
+conn data_owner/Supersecurepassword!
+
+create table customers ( 
+  customer_id integer not null primary key,
+  customer_name varchar2(100) not null
+);
+
+insert into customers values ( 1, 'First customer!' );
+
+ORA-01950: no privileges on tablespace 'USERS'
+
+</pre>
 
 <pre>
 create view – Allows you to create views
 create procedure – Gives the ability to create procedures, functions and packages
 create sequence – The ability to make sequences
 You can give many system privileges in one go. Grant these to data_owner by chaining them together like so:
+
 <b> grant create view, create procedure, create sequence to data_owner; <b>
 </pre>
 
