@@ -30,7 +30,7 @@ ORA-01045: user DATA_OWNER lacks CREATE SESSION privilege; logon denied
 
 This allows you to make tables. As well as indexes and constraints on them. But critically, not store data in them!
 Which is could lead to embarrassing errors when deploy your brand new application:
-</pre>
+<pre>
 conn data_owner/Supersecurepassword!
 
 create table customers ( 
@@ -43,6 +43,16 @@ insert into customers values ( 1, 'First customer!' );
 ORA-01950: no privileges on tablespace 'USERS'
 
 </pre>
+
+
+To avoid this, you need to give your user a tablespace quota. You'll want to do this on their default tablespace. Which you can find with:
+
+<pre> select default_tablespace from dba_users where  username = 'testuser '; </pre>
+
+DEFAULT_TABLESPACE   
+USERS
+
+
 
 <pre>
 create view – Allows you to create views
