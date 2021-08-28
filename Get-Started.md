@@ -59,6 +59,7 @@ alter user data_owner quota unlimited on users;
 
 </pre>
 
+ There are a few other privileges you’re likely to need:
 <pre>
 create view – Allows you to create views
 create procedure – Gives the ability to create procedures, functions and packages
