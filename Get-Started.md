@@ -1,12 +1,20 @@
 
 
 Steps to create a database.
-<pre> 1.) open SQL command line. </pre>
-<pre>2 .)  conn sys as sysdba 
+<pre> 1.) open SQL command line.
+To open sql from cmd , use command >   <b> sqlplus /nolog </b>  </pre> 
+
+<pre>2 .) <b> conn sys as sysdba </b> 
 enter sys/system/admin password </pre> 
-<pre>3.) Create Database Query -:   Create Database Automobiles ; </pre>
-<pre>Create Database if not exists Automobiles ; </pre>
-<pre>4.) To print current database name -: select ora_database_name from dual; </pre>
+<pre>3.) Create Database Query -: <b>  Create Database Automobiles ;  </b> </pre>
+<pre> <b> Create Database if not exists Automobiles ; </b> </pre>
+<pre>4.) To print current database name -: <b> select ora_database_name from dual; </b> </pre>
 
 CREATE A TABLE
-<pre>5.) To create a table in database , for a new user we have to grant privilages to that new user (called creating schema) </pre>
+<pre>5.) To create a table in database , for a new user we have to grant privilages to that new user (called creating schema)
+  SQL > <b> Grant create table to testuser ;  </b>   </pre>
+
+
+<pre> b). To create a table in database connect to database with db user (eg. here testuser)
+
+  SQL > <b> create table TataMotors(modelname varchar2(200));  </b> </pre>
