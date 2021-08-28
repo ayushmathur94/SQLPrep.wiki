@@ -14,7 +14,7 @@ Create User
 <pre> <b> create user new_username identified by "password"; </b> </pre>
 
 <pre> Grant Create session privilige to newly created user 
-<b> grant create session to data_owner; </pre>
+<b> grant create session to testuser ; </pre>
 
 
 
