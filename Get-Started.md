@@ -70,10 +70,5 @@ You can give many system privileges in one go. Grant these to data_owner by chai
 </pre>
 
 CREATE A TABLE
-<pre>5.)
-  SQL > 
-
-
-<pre> b). To create a table in database connect to database with db user (eg. here testuser)
-
-  SQL > <b> create table TataMotors(modelname varchar2(200));  </b> </pre>
+<pre>  To create a table in database connect to database with db user (eg. here testuser)
+   <b> create table TataMotors(modelname varchar2(200));  </b> </pre>
