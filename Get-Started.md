@@ -72,3 +72,7 @@ You can give many system privileges in one go. Grant these to data_owner by chai
 CREATE A TABLE
 <pre>  To create a table in database connect to database with db user (eg. here testuser)
    <b> create table TataMotors(modelname varchar2(200));  </b> </pre>
+
+
+To unlock a user 
+<pre> <b>  ALTER USER account IDENTIFIED BY password ACCOUNT UNLOCK; </b> </pre>
