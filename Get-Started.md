@@ -49,10 +49,15 @@ To avoid this, you need to give your user a tablespace quota. You'll want to do 
 
 <pre> select default_tablespace from dba_users where  username = 'testuser '; </pre>
 
+SYSTEM
 DEFAULT_TABLESPACE   
 USERS
 
+Assign the quota by altering the user, like so:
+<pre>
+alter user data_owner quota unlimited on users;
 
+</pre>
 
 <pre>
 create view – Allows you to create views
