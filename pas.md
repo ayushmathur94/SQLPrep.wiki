@@ -15,6 +15,7 @@ pass : ORACLE123
 -----
 dell black lap 
 
+sysdba is same 
 
 alter user hr identified by hr account unlock;
 
