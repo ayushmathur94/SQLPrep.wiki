@@ -10,3 +10,18 @@ ayush#1234
 usr ka naam : ORCAY
 pass : ORACLE123
 
+
+
+-----
+dell black lap 
+
+
+alter user hr identified by hr account unlock;
+
+create user  org identified by org#1234;
+
+grant all privileges to org;  
+
+*org is u know who
+
+
