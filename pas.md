@@ -19,6 +19,12 @@ sysdba is same
 
 alter user hr identified by hr account unlock;
 
+
+
+<b>to change password of user : </b><br>
+alter user _username_ identified by _password_; 
+
+
 create user  org identified by org#1234;
 
 grant all privileges to org;  
