@@ -35,3 +35,8 @@ grant all privileges to org;
 *org is u know who
 
 
+----
+Database 
+user : jcp
+pass : ayush#1234
+
