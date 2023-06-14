@@ -10,6 +10,8 @@ If Database with same name already exists check -:  <br/>
 
        SQL >  select * from v$database;
 
+ SQL > SELECT NAME FROM v$database;
+
 >or
 
        SQL >  select ora_database_name from dual;
