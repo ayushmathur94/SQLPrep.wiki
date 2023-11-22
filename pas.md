@@ -17,6 +17,11 @@ alter user _username_ identified by _password_;
 
 
 
+
+my sql pass <br>
+user- root   pass : mysql@0987 <br>
+user - axis  pass : axis@0987
+
 -----
 dell black lap 
 
